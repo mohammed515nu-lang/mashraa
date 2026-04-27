@@ -1,0 +1,53 @@
+# Keep EAS upload minimal and avoid local symlinks
+node_modules/
+.expo/
+dist/
+web-build/
+
+# Local env files
+.env
+.env*.local
+
+# Native generated folders
+ios/
+android/
+
+# Agent/tooling folders with symlinks
+.agents
+.agents/
+.agents/skills/
+.agents/skills/building-native-ui
+.agents/skills/building-native-ui/
+.agents/skills/building-native-ui/**
+/.agents/**
+**/.agents/**
+.claude/
+.cursor/
+.vibe/
+.zencoder/
+.trae/
+.windsurf/
+.openhands/
+.roo/
+.neovate/
+.mux/
+.qwen/
+.continue/
+.bob/
+.mcpjam/
+.crush/
+.pochi/
+.qoder/
+.kode/
+.commandcode/
+.augment/
+.pi/
+.adal/
+.cortex/
+.kiro/
+.codebuddy/
+.iflow/
+.kilocode/
+.goose/
+.factory/
+.junie/

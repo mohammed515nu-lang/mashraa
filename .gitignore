@@ -1,0 +1,15 @@
+.DS_Store
+Thumbs.db
+
+# Secrets / local config
+**/.env
+**/.env.local
+**/.env.*.local
+
+# Dependencies
+**/node_modules/
+
+# Build artifacts
+**/dist/
+**/build/
+**/.expo/
